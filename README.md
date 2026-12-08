@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="skills/paper-zh-paragraph/assets/icon.svg" width="48" alt="论文中英对照">
-
-# 论文中英对照
+# 论文中英逐段对照skill
 
 **英文一段，中文一段。图表公式，保留原貌。**
 
@@ -36,7 +34,7 @@
 使用 [Skills CLI](https://github.com/vercel-labs/skills) 安装（Node.js 22.20+）：
 
 ```bash
-npx skills add oldjie/paper-zh-paragraph --skill paper-zh-paragraph
+npx skills add oldjie/bilingual-paper-translation-skill --skill paper-zh-paragraph
 ```
 
 也可以将 [`skills/paper-zh-paragraph`](skills/paper-zh-paragraph) 文件夹导入所用工具的技能目录。运行环境需具备对应的文档处理与导出能力。
