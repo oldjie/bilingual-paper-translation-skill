@@ -72,4 +72,4 @@ python /path/to/paper-zh-paragraph/scripts/check_segments.py \
 
 ## 许可
 
-技能与代码采用 [MIT License](LICENSE)。论文示例保留原文来源。
+技能与代码采用 [MIT License](LICENSE)。
