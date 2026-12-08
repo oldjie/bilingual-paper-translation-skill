@@ -1,0 +1,8 @@
+interface:
+  display_name: 论文中英双语翻译
+  short_description: 逐段中英对照翻译英文文献，保留原图表公式，支持全文翻译与断点续译
+  default_prompt: 使用 $paper-zh-paragraph 将附件英文文献制作为逐段中英对照 PDF，图表和公式保留原貌。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  allow_implicit_invocation: true
